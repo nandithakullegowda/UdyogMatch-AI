@@ -421,10 +421,8 @@ with tab3:
 
     st.markdown("#### Applicable Karnataka & Central MSME Schemes")
     st.info(
-        "1. **DGFT e-Certificate of Origin (e-CoO):** Single digital portal to claim 0% duty under India-Japan CEPA, India-UAE CEPA, and India-Australia ECTA.
-"
-        "2. **Karnataka Industrial Policy (2025–30) MSME Incentives:** Capital investment subsidy, 100% stamp duty exemption in Tier-2/3 districts (Mysuru, Hubballi-Dharwad, Tumakuru), and quality certification reimbursement.
-"
+        "1. **DGFT e-Certificate of Origin (e-CoO):** Single digital portal to claim 0% duty under India-Japan CEPA, India-UAE CEPA, and India-Australia ECTA."
+        "2. **Karnataka Industrial Policy (2025–30) MSME Incentives:** Capital investment subsidy, 100% stamp duty exemption in Tier-2/3 districts (Mysuru, Hubballi-Dharwad, Tumakuru), and quality certification reimbursement."
         "3. **MSME ZED (Zero Defect Zero Effect) Scheme:** Up to 80% subsidy for micro/small enterprises on testing and export quality compliance."
     )
 
@@ -459,11 +457,8 @@ with tab4:
 
     st.markdown("#### Exporter Feedback Loop (Simulated SME Voice/Text Clustering)")
     st.success(
-        "**Top 3 Reported MSME Friction Points (Last 30 Days — Karnataka Sample):**
-"
-        "- **44% Rules-of-Origin & Lab Assay Delays:** Small spice/food units lack local NABL testing in Tier-2 districts.
-"
-        "- **33% High Minimum Order Quantities (MOQs):** Early-stage D2C founders struggle to find FSSAI-certified runs under 500 units.
-"
+        "**Top 3 Reported MSME Friction Points (Last 30 Days — Karnataka Sample):**"
+        "- **44% Rules-of-Origin & Lab Assay Delays:** Small spice/food units lack local NABL testing in Tier-2 districts."
+        "- **33% High Minimum Order Quantities (MOQs):** Early-stage D2C founders struggle to find FSSAI-certified runs under 500 units."
         "- **23% Working Capital Lock-up:** 60-day export buyer payment cycles strain micro-enterprise cash flow."
     )
