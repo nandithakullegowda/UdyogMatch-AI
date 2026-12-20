@@ -378,8 +378,7 @@ with tab2:
         uploaded_pdf = st.file_uploader("Upload PDF Quotation", type=["pdf"])
         if uploaded_pdf is not None:
             reader = PdfReader(uploaded_pdf)
-            extracted_text = "
-".join(page.extract_text() or "" for page in reader.pages)
+            extracted_text = "\n".join(page.extract_text() or "" for page in reader.pages)
             st.text_area("Extracted PDF Text", extracted_text[:1000], height=150)
             if "GST" not in extracted_text.upper():
                 st.error("🚩 Self-Check Flag: Uploaded PDF is missing a valid 15-digit GSTIN field.")
